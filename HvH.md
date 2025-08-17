@@ -1,26 +1,26 @@
 ## Doubletap
 
 #### Doubletap
-Fire shots more quickly, after having [charged ticks](wiki/HvH#Recharge-ticks). 
+Fire shots more quickly, after having [charged ticks](https://github.com/rei-2/Amalgam/wiki/HvH#Recharge-ticks). 
 
 #### Warp
-Move quicker, after having [charged ticks](wiki/HvH#Recharge-ticks). 
+Move quicker, after having [charged ticks](https://github.com/rei-2/Amalgam/wiki/HvH#Recharge-ticks). 
 
 #### Recharge ticks
-Recharge ticks for use with [doubletap](wiki/HvH#Doubletap) or [warp](wiki/HvH#Warp). 
+Recharge ticks for use with [doubletap](https://github.com/rei-2/Amalgam/wiki/HvH#Doubletap) or [warp](https://github.com/rei-2/Amalgam/wiki/HvH#Warp). 
 
 #### Anti-warp
 Prevent moving with doubletap. 
 <br>Note: only works while grounded. 
 
 #### Tick limit
-Maximum amount of ticks to use in [doubletap](wiki/HvH#Doubletap). 
+Maximum amount of ticks to use in [doubletap](https://github.com/rei-2/Amalgam/wiki/HvH#Doubletap). 
 
 #### Warp rate
-Maximum amount of ticks to use in [warp](wiki/HvH#Warp). 
+Maximum amount of ticks to use in [warp](https://github.com/rei-2/Amalgam/wiki/HvH#Warp). 
 
 #### Recharge limit
-Maximum amount of ticks to recharge to. Can help with ensuring ticks are available to choke if [this](wiki/HvH#Recharge-limit) is under `sv_maxusrcmdprocessticks`. 
+Maximum amount of ticks to recharge to. Can help with ensuring ticks are available to choke if [this](https://github.com/rei-2/Amalgam/wiki/HvH#Recharge-limit) is under `sv_maxusrcmdprocessticks`. 
 
 #### Passive recharge
 Amount of ticks to recharge per second. 
@@ -31,12 +31,12 @@ Amount of ticks to recharge per second.
 
 #### Fakelag
 \- Off: do not fakelag. 
-<br>\- Plain: fakelag based on [plain ticks](wiki/HvH#Plain-ticks). 
-<br>\- Random: fakelag based on [random ticks](wiki/HvH#Random-ticks). 
+<br>\- Plain: fakelag based on [plain ticks](https://github.com/rei-2/Amalgam/wiki/HvH#Plain-ticks). 
+<br>\- Random: fakelag based on [random ticks](https://github.com/rei-2/Amalgam/wiki/HvH#Random-ticks). 
 <br>\- Adaptive: fakelag based on movement. 
 
 #### Options
-When fakelag should be active. *On unduck* activates regardless of [fakelag](wiki/HvH#Fakelag) setting. 
+When fakelag should be active. *On unduck* activates regardless of [fakelag](https://github.com/rei-2/Amalgam/wiki/HvH#Fakelag) setting. 
 
 #### Plain ticks
 Amount of ticks to fakelag for with *Plain*. 
@@ -67,7 +67,7 @@ Pitch to be sent to other players.
 
 #### Real yaw
 Yaw to be used on the server. 
-<br>Note: choking more ticks makes [this](wiki/HvH#Real-yaw) value more effective. 
+<br>Note: choking more ticks makes [this](https://github.com/rei-2/Amalgam/wiki/HvH#Real-yaw) value more effective. 
 
 #### Fake yaw
 Yaw to be sent to other players. 
@@ -85,10 +85,10 @@ Value to be added to real yaw.
 Value to be added to fake yaw. 
 
 #### Real value
-Value used in *Edge* and *Jitter* [real yaw](wiki/HvH#Real-yaw) modes. 
+Value used in *Edge* and *Jitter* [real yaw](https://github.com/rei-2/Amalgam/wiki/HvH#Real-yaw) modes. 
 
 #### Fake value
-Value used in *Edge* and *Jitter* [fake yaw](wiki/HvH#Fake-yaw) modes. 
+Value used in *Edge* and *Jitter* [fake yaw](https://github.com/rei-2/Amalgam/wiki/HvH#Fake-yaw) modes. 
 
 #### Spin speed
 Speed in which to speed, in degrees per second. 
@@ -143,7 +143,7 @@ Manually toggle minwalk on player closest to crosshair.
 ## Auto Peek
 
 #### Enabled
-Automatically move back to point after attacking. Point is set when [this](wiki/HvH#Enabled-2) is enabled, after having attacked and moved back to point, or after having landed. 
+Automatically move back to point after attacking. Point is set when [this](https://github.com/rei-2/Amalgam/wiki/HvH#Enabled-2) is enabled, after having attacked and moved back to point, or after having landed. 
 
 
 
@@ -159,7 +159,7 @@ Which methods to use for detection.
 <br>\- Duck speed: Detects players moving abormally quickly consistently while ducking. 
 
 #### Detections required
-Amount of detections required to mark a player as a cheater. Keep as 0 to disable [this](wiki/HvH#Detections-required) functionality. 
+Amount of detections required to mark a player as a cheater. Keep as 0 to disable [this](https://github.com/rei-2/Amalgam/wiki/HvH#Detections-required) functionality. 
 
 #### Minimum choking
 Minimum amount of ticks players need to choke to be detected in packet choking detection. 
@@ -175,7 +175,7 @@ Maximum angle in degrees from the first angle to third to be detected in aim fli
 ## Speedhack
 
 Move faster by using more ticks. 
-<br>Note: [this](wiki/HvH#Speedhack) only properly works on servers that allow speedhacking. 
+<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/HvH#Speedhack) only properly works on servers that allow speedhacking. 
 
 #### Enabled
 Whether or not to use speedhack. 
