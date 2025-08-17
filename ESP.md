@@ -35,7 +35,7 @@ Which entities to target. Extra visuals like *Fake angle* are also here.
 Which [targetted](https://github.com/rei-2/Amalgam/wiki/ESP#Targets-1) entities to further include. 
 <br>Note: as an example, to target all enemies, all *Enemy*, *BLU*, and *RED* will need to be selected. 
 <br>Note: if *Dormant* is selected, any non-dormant entities will be excluded, and vice versa. 
-<br>Note: local player is not excempt from any conditions, so to ignore the local player from team, a separate group will need to be created. 
+<br>Note: local player is not exempt from any conditions, so to ignore the local player from team, a separate group will need to be created. 
 
 #### Players
 Which players to further include. By default this is all players if no options are selected, and all classes if no classes are selected, or all conditions of no conditions are selected. 
