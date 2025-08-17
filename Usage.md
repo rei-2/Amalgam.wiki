@@ -1,0 +1,25 @@
+### Injector
+
+Any DLL injector able to inject Amalgam into TF2 will work. [Xenos](https://github.com/DarthTon/Xenos/releases) or [Simple-Manual-Map-Injector](https://github.com/TheCruZ/Simple-Manual-Map-Injector)* are recommended. 
+
+\* May not support all exceptions 
+
+### VAC
+
+[VAC bypass](https://github.com/danielkrupinski/VAC-Bypass-Loader) is recommended. Valve may to see if a VAC bypass is being used in TF2, though if you don't want to risk a VAC ban/don't know what you are doing, use one. 
+
+### Game bans
+
+It is possible to be manually game banned from TF2. This generally happens when using features that are easily visible to other players/a server demo file, like rage antiaim or using silent aim with hitscan. As mentioned [here](wiki/Usage#VAC), using a VAC bypass *may* increase the likelihood of a game ban. 
+
+### DLL
+
+AVX2 may be faster than SSE2 though not all CPUs support it (`Steam > Help > System Information > Processor Information > AVX2`). Freetype uses freetype as the text rasterizer and includes some custom fonts, which results in better looking text but larger DLL sizes. PDBs are for developer use. 
+
+### Download
+
+Downloading is done [here](https://github.com/rei-2/Amalgam) through [nightly.link](https://nightly.link/). If nightly.link is down or can't be accessed, you can still download through [GitHub](https://github.com/rei-2/Amalgam/actions) with an account. 
+
+### Files
+
+Configs and other files are stored in `..\Team Fortress 2\Amalgam`. More info [here](wiki/Config)
