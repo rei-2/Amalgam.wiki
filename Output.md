@@ -1,0 +1,1 @@
+Output window for the menu. Right clicking on a message can allow copying of the message. 
