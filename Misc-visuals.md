@@ -8,7 +8,7 @@ Which players to draw chat tags for.
 
 #### Field of view
 Field of view to be overridden to while unscoped. Disabled if 0. 
-<br>Note: if field of view is abnormal even while disabled, [`cl_fullupdate`](wiki/Extra#Buttons) can be used to fix it. 
+<br>Note: if field of view is abnormal even while disabled, [`cl_fullupdate`](https://github.com/rei-2/Amalgam/wiki/Extra#Buttons) can be used to fix it. 
 
 #### Zoomed field of view
 Field of view to be overridden to while scoped. Disabled if 0. 
@@ -90,7 +90,7 @@ Disables taunts.
 Removes scope overlay. 
 
 #### Post processing
-Disables post processing. [This](wiki/Misc-visuals#Post-processing) may free up resources and make the game run better. 
+Disables post processing. [This](https://github.com/rei-2/Amalgam/wiki/Misc-visuals#Post-processing) may free up resources and make the game run better. 
 
 #### Screen overlays
 Disables screen overlays, like underwater or jarate. 
@@ -118,10 +118,10 @@ Disables message of the day.
 ## Viewmodel
 
 #### Crosshair aim position
-Draws crosshair at targetted [aimbot](wiki/Aimbot) position. 
+Draws crosshair at targetted [aimbot](https://github.com/rei-2/Amalgam/wiki/Aimbot) position. 
 
 #### Viewmodel aim position
-Redirects viewmodel to targetted [aimbot](wiki/Aimbot) position. 
+Redirects viewmodel to targetted [aimbot](https://github.com/rei-2/Amalgam/wiki/Aimbot) position. 
 
 #### Offset X/Y/Z
 Position vars for viewmodel offset. 
