@@ -1,4 +1,4 @@
-[Usage](wiki/Usage)
+<br>[Usage](wiki/Usage)
 
 #
 
@@ -83,3 +83,4 @@ Settings
 - [Extra](wiki/Extra)
   - [Debug](wiki/Extra#Debug)
   - [Buttons](wiki/Extra#Buttons)
+<br>
