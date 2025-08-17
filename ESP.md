@@ -7,7 +7,7 @@ This is what is used to select entities and what to draw on them. This is meant 
 Note: not everything is applicable to every entity, like backtrack to non-players or esp to ragdolls. 
 
 #### Active groups
-Elements within groups are not able to be bound, but groups themselves are with [this](wiki/ESP#Active-groups) var. [This](wiki/ESP#Active-groups) can also act as a quick toggle for groups. 
+Elements within groups are not able to be bound, but groups themselves are with [this](https://github.com/rei-2/Amalgam/wiki/ESP#Active-groups) var. [This](https://github.com/rei-2/Amalgam/wiki/ESP#Active-groups) can also act as a quick toggle for groups. 
 <br>Note: because of the way this var works to control groups, no more than 32 can be created. 
 
 
@@ -15,7 +15,7 @@ Elements within groups are not able to be bound, but groups themselves are with 
 ## Color
 
 #### Group color
-Controls color for [ESP](wiki/ESP#ESP)'s box and glow. The alpha value also controls [ESP](wiki/ESP#ESP)'s transparency. 
+Controls color for [ESP](https://github.com/rei-2/Amalgam/wiki/ESP#ESP)'s box and glow. The alpha value also controls [ESP](https://github.com/rei-2/Amalgam/wiki/ESP#ESP)'s transparency. 
 
 #### Tags override color
 Whether or not tags are allowed to override the group color. 
@@ -32,7 +32,7 @@ Which entities to target. Extra visuals like *Fake angle* are also here.
 ## Conditions
 
 #### Conditions
-Which [targetted](wiki/ESP#Targets-1) entities to further include. 
+Which [targetted](https://github.com/rei-2/Amalgam/wiki/ESP#Targets-1) entities to further include. 
 <br>Note: as an example, to target all enemies, all *Enemy*, *BLU*, and *RED* will need to be selected. 
 <br>Note: if *Dormant* is selected, any non-dormant entities will be excluded, and vice versa. 
 <br>Note: local player is not excempt from any conditions, so to ignore the local player from team, a separate group will need to be created. 
@@ -51,17 +51,17 @@ Which projectiles to further include. By default this is all projectiles if no o
 ## ESP
 
 #### Draw
-Which elements to draw in [ESP](wiki/ESP#ESP). Not all options are available and apply to every entity. 
+Which elements to draw in [ESP](https://github.com/rei-2/Amalgam/wiki/ESP#ESP). Not all options are available and apply to every entity. 
 
 
 
 ## Chams
 
 #### Visible material
-How to draw [target](wiki/ESP#Targets)'s visible 3D model. 
+How to draw [target](https://github.com/rei-2/Amalgam/wiki/ESP#Targets)'s visible 3D model. 
 
 #### Occluded material
-How to draw [target](wiki/ESP#Targets)'s occluded 3D model. 
+How to draw [target](https://github.com/rei-2/Amalgam/wiki/ESP#Targets)'s occluded 3D model. 
 
 
 
@@ -83,10 +83,10 @@ Whether or not to draw player backtrack models.
 <br>\- Always: draws regardless of weapon type if enabled. 
 
 #### Offscreen arrows
-Draws arrows to [target](wiki/ESP#Targets) if offscreen. 
+Draws arrows to [target](https://github.com/rei-2/Amalgam/wiki/ESP#Targets) if offscreen. 
 
 #### Sightlines
 Draws sightline for player if scoped or charging a shot. 
 
 #### Pickup timer
-Draws time until [targetted](wiki/ESP#Targets) pickup respawns again. 
+Draws time until [targetted](https://github.com/rei-2/Amalgam/wiki/ESP#Targets) pickup respawns again. 
