@@ -1,3 +1,5 @@
+[Home](https://github.com/rei-2/Amalgam/wiki)
+
 [Usage](https://github.com/rei-2/Amalgam/wiki/Usage)
 
 #
