@@ -6,10 +6,10 @@
 <br>\- Directional: automatically strafes player based on movement keys. 
 
 #### Auto strafe turn scale
-How fast for the directional [auto strafe](wiki/Misc#Auto-strafe) to turn. 
+How fast for the directional [auto strafe](https://github.com/rei-2/Amalgam/wiki/Misc#Auto-strafe) to turn. 
 
 #### Auto strafe max delta
-Maximum amount for the directional [auto strafe](wiki/Misc#Auto-strafe) to try to turn. 
+Maximum amount for the directional [auto strafe](https://github.com/rei-2/Amalgam/wiki/Misc#Auto-strafe) to try to turn. 
 
 #### Bunnyhop
 Automatically jump when landing. 
@@ -18,8 +18,8 @@ Automatically jump when landing.
 Automatically jump when walking off of a ledge. 
 
 #### Auto jumpbug
-Automatically prevent fall damage in some situations. [This](wiki/Misc#Auto-jumpbug) is active while ducking. 
-<br>Note: [this](wiki/Misc#Auto-jumpbug) is unreliable without setups, do not depend on it. 
+Automatically prevent fall damage in some situations. [This](https://github.com/rei-2/Amalgam/wiki/Misc#Auto-jumpbug) is active while ducking. 
+<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Auto-jumpbug) is unreliable without setups, do not depend on it. 
 
 #### No push
 Disables pushback from teammates. 
@@ -35,11 +35,11 @@ Automatically stop quicker.
 
 #### Fast accelerate
 Start walking quicker. 
-<br>Note: [this](wiki/Misc#Fast-accelerate) uses viewangle manipulation, if ticks can't be choked [this](wiki/Misc#Fast-accelerate) will be visible to other players. 
+<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Fast-accelerate) uses viewangle manipulation, if ticks can't be choked [this](https://github.com/rei-2/Amalgam/wiki/Misc#Fast-accelerate) will be visible to other players. 
 
 #### Duck speed
 Move faster while ducking, though may not work all the time and may need the user to duck while walking. 
-<br>Note: [this](wiki/Misc#Duck-speed) uses viewangle manipulation, if ticks can't be choked [this](wiki/Misc#Duck-speed) will be visible to other players. 
+<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Duck-speed) uses viewangle manipulation, if ticks can't be choked [this](https://github.com/rei-2/Amalgam/wiki/Misc#Duck-speed) will be visible to other players. 
 
 #### Movement lock
 Locks movement in a direction regardless of viewangles. 
@@ -59,11 +59,11 @@ Attempts to prevent being backstabbed by changing viewangles.
 
 #### Anti-AFK
 Prevents getting kicked for being AFK by periodically sending movement key presses*. 
-<br>\* [This](wiki/Misc#Anti-AFK) will not actually move you. 
+<br>\* [This](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-AFK) will not actually move you. 
 
 #### Anti-autobalance
 Prevents auto-balance from putting you on the other team by retrying. 
-<br>Note: [this](wiki/Misc#Anti-autobalance) will not work on the instant autobalance while dead. 
+<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-autobalance) will not work on the instant autobalance while dead. 
 <br>Note: you may get an ad-hoc connection error if retrying too many times on Valve servers. 
 
 #### Taunt control
@@ -71,7 +71,7 @@ Allows for better control of taunts. Sets taunt yaw to viewangles and allows for
 
 #### Kart control
 Allows for better control of karts. Sets kart yaw to viewangles and allows for more control with movement keys. Disables kart cage movement restriction. 
-<br>Note: [this](wiki/Misc#Kart-control) uses viewangle manipulation, if ticks can't be choked [this](wiki/Misc#Kart-control) will be visible to other players. 
+<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Kart-control) uses viewangle manipulation, if ticks can't be choked [this](https://github.com/rei-2/Amalgam/wiki/Misc#Kart-control) will be visible to other players. 
 
 #### Auto F2 ignored
 Automatically votes F2 on any friends/party members or anyone ignored. 
@@ -97,33 +97,33 @@ Allows unrestricted equipping of hats, regardless of region restrictions.
 
 #### Backpack expander
 Increases the effective size of the backpack. 
-<br>Note: while [this](wiki/Misc#Backpack-expander) may be fine ingame, it can cause issues when trading to an account with an overflowing inventory. 
+<br>Note: while [this](https://github.com/rei-2/Amalgam/wiki/Misc#Backpack-expander) may be fine ingame, it can cause issues when trading to an account with an overflowing inventory. 
 
 #### Ping reducer
 Reduces scoreboard ping. 
 <br>Note: real ping can still be found through `status` or `ping`. 
 
 #### cl_cmdrate
-Value to reduce scoreboard ping by. (500ms / [this](wiki/Misc#cl_cmdrate))
+Value to reduce scoreboard ping by. (500ms / [this](https://github.com/rei-2/Amalgam/wiki/Misc#cl_cmdrate))
 
 
 
 ## Game
 
 #### Anti-cheat compatibility
-Attempts to restrict cheat features to prevent detections via server sided anti-cheats. [This](wiki/Misc#Anti-cheat-compatibility) will affect and prevent things like crithack and out of bounds viewangles. 
-<br>Note: [this](wiki/Misc#Anti-cheat-compatibility) was mainly tested against [StAC](https://github.com/sapphonie/StAC-tf2) and may not work against every anit-cheat. 
+Attempts to restrict cheat features to prevent detections via server sided anti-cheats. [This](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat-compatibility) will affect and prevent things like crithack and out of bounds viewangles. 
+<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat-compatibility) was mainly tested against [StAC](https://github.com/sapphonie/StAC-tf2) and may not work against every anit-cheat. 
 
 #### F2P chat bypass
 Allows opening the chat as a F2P. 
-<br>Note: [this](wiki/Misc#F2P-chat-bypass) is purely visual and will not actually allow you to talk. 
+<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#F2P-chat-bypass) is purely visual and will not actually allow you to talk. 
 
 #### Network fix
 Reduces the delay in network latency. 
 
 #### Bones optimization
 Uses bones more efficiently, though prevents interpolation from properly being used. 
-<br>Note: if [ESP](wiki/ESP#ESP) is dragging behind the playermodel, you can enable the [interpolation](wiki/Misc-visuals#Interpolation) removal to fix it. 
+<br>Note: if [ESP](https://github.com/rei-2/Amalgam/wiki/ESP#ESP) is dragging behind the playermodel, you can enable the [interpolation](https://github.com/rei-2/Amalgam/wiki/Misc-visuals#Interpolation) removal to fix it. 
 
 
 
@@ -131,7 +131,7 @@ Uses bones more efficiently, though prevents interpolation from properly being u
 
 #### Force regions
 Forces specific regions to be used by the game. Disabled if none are selected. 
-<br>Note: if you can't find a game with [this](wiki/Misc#Force-regions) enabled, then disable all options and requeue. 
+<br>Note: if you can't find a game with [this](https://github.com/rei-2/Amalgam/wiki/Misc#Force-regions) enabled, then disable all options and requeue. 
 
 #### Freeze queue
 Prevents game from automatically joining you into a match after 10 seconds. 
