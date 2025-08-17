@@ -24,4 +24,4 @@ Where to output information to.
 #### Tags
 #### Aliases
 #### Resolver
-Individual options for [log to](wiki/Logging#Log-to). 
+Individual options for [log to](https://github.com/rei-2/Amalgam/wiki/Logging#Log-to). 
