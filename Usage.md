@@ -10,7 +10,7 @@ Any DLL injector able to inject Amalgam into TF2 will work. [Xenos](https://gith
 
 ### Game bans
 
-It is possible to be manually game banned from TF2. This generally happens when using features that are easily visible to other players/a server demo file, like rage antiaim or using silent aim with hitscan. As mentioned [here](wiki/Usage#VAC), using a VAC bypass *may* increase the likelihood of a game ban. 
+It is possible to be manually game banned from TF2. This generally happens when using features that are easily visible to other players/a server demo file, like rage antiaim or using silent aim with hitscan. As mentioned [here](https://github.com/rei-2/Amalgam/wiki/Usage#VAC), using a VAC bypass *may* increase the likelihood of a game ban. 
 
 ### DLL
 
@@ -22,4 +22,4 @@ Downloading is done [here](https://github.com/rei-2/Amalgam) through [nightly.li
 
 ### Files
 
-Configs and other files are stored in `..\Team Fortress 2\Amalgam`. More info [here](wiki/Config)
+Configs and other files are stored in `..\Team Fortress 2\Amalgam`. More info [here](https://github.com/rei-2/Amalgam/wiki/Config)
