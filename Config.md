@@ -6,13 +6,13 @@ Configs are stored in `..\Team Fortress 2\Amalgam`, and visual configs in `..\Te
 
 ## Config
 
-Holds configs for all features, and will load/save all vars, [binds](wiki/Binds), and [groups](wiki/ESP). 
+Holds configs for all features, and will load/save all vars, [binds](https://github.com/rei-2/Amalgam/wiki/Binds), and [groups](https://github.com/rei-2/Amalgam/wiki/ESP). 
 
 
 
 ## Visuals
 
-Holds configs for all visual features, and will only load/save vars and [groups](wiki/ESP). 
+Holds configs for all visual features, and will only load/save vars and [groups](https://github.com/rei-2/Amalgam/wiki/ESP). 
 
 
 
