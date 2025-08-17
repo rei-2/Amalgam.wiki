@@ -81,7 +81,7 @@ Disables visual interpolation.
 Disables visual lerp delay. 
 
 #### Disguises
-Removes disguises. 
+Removes disguises. This can help with hitbox accuracy on disguised spies. 
 
 #### Taunts
 Disables taunts. 
