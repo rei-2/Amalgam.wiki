@@ -1,10 +1,10 @@
 ## Groups
 
-This is what is used to select entities and what to draw on them. This is meant to be a more customizeable system than a simple set of checkboxes/dropdowns. If an entity qualifies for multiple groups, the latest group will have priority. Groups will set all options of esp, chams, glow, etc. non-exclusively. 
+This is what is used to select entities and what to draw on them. This is meant to be a more customizeable system than a simple set of checkboxes/dropdowns. If an entity qualifies for multiple groups, the latest group will have priority. Groups will set all options of ESP, chams, glow, etc. non-exclusively. 
 
 [![Groups](https://raw.githubusercontent.com/rei-2/Amalgam/master/.github/assets/wiki/ESP.png)](https://raw.githubusercontent.com/rei-2/Amalgam/master/.github/assets/wiki/ESP.png)
 
-Note: not everything is applicable to every entity, like backtrack to non-players or esp to ragdolls. 
+Note: not everything is applicable to every entity, like backtrack to non-players or ESP to ragdolls. 
 
 #### Active groups
 Elements within groups are not able to be bound, but groups themselves are with [this](https://github.com/rei-2/Amalgam/wiki/ESP#Active-groups) var. [This](https://github.com/rei-2/Amalgam/wiki/ESP#Active-groups) can also act as a quick toggle for groups. 
