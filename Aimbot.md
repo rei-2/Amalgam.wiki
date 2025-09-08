@@ -70,10 +70,13 @@ Attempt to nullify any spread applied.
 #### Hitboxes
 Which hitboxes to target. 
 
+#### Multipoint hitboxes
+Which hitboxes to use with multipoint. 
+
 #### Modifiers
 Changes to hitscan aimbot behavior. 
 
-#### Point scale
+#### Multipoint scale
 Extra points to target on hitboxes, higher values being further out. Use lower values for more accurate shots. 
 
 #### Tapfire distance
@@ -163,6 +166,12 @@ Automatically heal targets with the Medi Gun. Built into [general aimbot](https:
 
 #### Auto arrow
 Automatically heal targets with the Crusader's Crossbow. Built into [general aimbot](https://github.com/rei-2/Amalgam/wiki/Aimbot#General) but ignores [target](https://github.com/rei-2/Amalgam/wiki/Aimbot#Target) and [ignore](https://github.com/rei-2/Amalgam/wiki/Aimbot#Ignore). 
+
+#### Auto repair
+Automatically repair and upgrade buildings. Built into [general aimbot](https://github.com/rei-2/Amalgam/wiki/Aimbot#General) but ignores [target](https://github.com/rei-2/Amalgam/wiki/Aimbot#Target) and [ignore](https://github.com/rei-2/Amalgam/wiki/Aimbot#Ignore). 
+
+#### Auto sandvich
+Automatically throw the sandvich at teammates. Built into [general aimbot](https://github.com/rei-2/Amalgam/wiki/Aimbot#General) but ignores [target](https://github.com/rei-2/Amalgam/wiki/Aimbot#Target) and [ignore](https://github.com/rei-2/Amalgam/wiki/Aimbot#Ignore). 
 
 #### Auto vaccinator
 Automatically cycle and pop resistances based on surrounding dangers. 
