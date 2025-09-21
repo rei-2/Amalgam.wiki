@@ -10,7 +10,7 @@ Any DLL injector able to inject Amalgam into TF2 will work. [Xenos](https://gith
 
 ### Game bans
 
-It is possible to be manually game banned from TF2. This generally happens when using features that are easily visible to other players/a server demo file, like rage antiaim or using silent aim with hitscan. As mentioned [here](https://github.com/rei-2/Amalgam/wiki/Usage#VAC), using a VAC bypass *may* increase the likelihood of a game ban. If an account is empty and F2P it is likely to also be deleted; this usually appears like the account has been logged out and the profile can't load. 
+It is possible to be manually game banned from TF2. This generally happens when using features that are easily visible to other players/a server demo file, like rage antiaim or using silent aim with hitscan. An abnormal amount of successful votekicks may also contribute to a game ban. As mentioned [here](https://github.com/rei-2/Amalgam/wiki/Usage#VAC), using a VAC bypass *may* increase the likelihood of a game ban. If an account is empty and F2P it is likely to also be deleted; this usually appears like the account has been logged out and the profile can't load. 
 
 ### DLL
 
