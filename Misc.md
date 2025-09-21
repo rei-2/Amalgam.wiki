@@ -113,6 +113,16 @@ Value to reduce scoreboard ping by. (500ms / [this](https://github.com/rei-2/Ama
 #### Anti-cheat compatibility
 Attempts to restrict cheat features to prevent detections via server sided anti-cheats. [This](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat-compatibility) will affect and prevent things like crithack and out of bounds viewangles. 
 <br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat-compatibility) was mainly tested against [StAC](https://github.com/sapphonie/StAC-tf2) and may not work against every anit-cheat. 
+List of things that [this](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat-compatibility) restricts/controls: 
+\- Crithack's command number forcing, though a pseudo crithack by avoiding crits is still possible. 
+<br>\- Prevents sending out-of-bounds player angles. 
+<br>\- Prevents too many perfect bunnyhops in a row. 
+<br>\- Misc user command detections that may be flagged, such as triggerbot or aim flicking. 
+<br>\- Removes backtrack window. 
+<br>\- Restricts interp to 100ms. 
+<br>\- Spoofs convar querying. 
+<br>\- Assumes `sv_maxusrcmdprocessticks` is set to 8. 
+
 
 #### F2P chat bypass
 Allows opening the chat as a F2P. 
