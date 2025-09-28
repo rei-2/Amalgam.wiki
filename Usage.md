@@ -6,7 +6,7 @@ Any DLL injector able to inject Amalgam into TF2 will work. [Xenos](https://gith
 
 ### VAC
 
-[VAC bypass](https://github.com/danielkrupinski/VAC-Bypass-Loader) is recommended. Valve may to see if a VAC bypass is being used in TF2, though if you don't want to risk a VAC ban/don't know what you are doing, use one. 
+[VAC bypass](https://github.com/danielkrupinski/VAC-Bypass-Loader) is recommended. Valve may be able to see if a VAC bypass is being used in TF2, though if you don't want to risk a VAC ban/don't know what you are doing, use one. 
 
 ### Game bans
 
@@ -19,6 +19,10 @@ AVX2 may be faster than SSE2 though not all CPUs support it (`Steam > Help > Sys
 ### Download
 
 Downloading is done [here](https://github.com/rei-2/Amalgam) through [nightly.link](https://nightly.link/). If nightly.link is down or can't be accessed, you can still download through [GitHub](https://github.com/rei-2/Amalgam/actions) with an account. 
+
+### Menu
+
+This is where the majority of control of Amalgam takes place. This includes general options, binds, indicators, etc. By default, the keys to toggle menu visibility are Insert or F3. 
 
 ### Files
 
