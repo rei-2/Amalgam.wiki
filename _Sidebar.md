@@ -85,3 +85,6 @@ Settings
 - [Extra](https://github.com/rei-2/Amalgam/wiki/Extra)
   - [Debug](https://github.com/rei-2/Amalgam/wiki/Extra#Debug)
   - [Buttons](https://github.com/rei-2/Amalgam/wiki/Extra#Buttons)
+
+Misc
+- [Commands](https://github.com/rei-2/Amalgam/wiki/Commands)
