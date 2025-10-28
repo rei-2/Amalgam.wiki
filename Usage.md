@@ -18,7 +18,11 @@ AVX2 may be faster than SSE2 though not all CPUs support it (`Steam > Help > Sys
 
 ### Download
 
-Downloading is done [here](https://github.com/rei-2/Amalgam) through [nightly.link](https://nightly.link/). If nightly.link is down or can't be accessed, you can still download through [GitHub](https://github.com/rei-2/Amalgam/actions) with an account. 
+Downloading is done [here](https://github.com/rei-2/Amalgam) through [nightly.link](https://nightly.link/). Each time a commit is pushed, it will be automatically built and uploaded, and can be downloaded once done on GitHub's end. If nightly.link is down or can't be accessed, you can still download through [GitHub](https://github.com/rei-2/Amalgam/actions) with an account. 
+
+### Updates
+
+TF2 updates may break loading in some form due to the invalidation of signatures or changes to offsets. If this happens, download the latest build if it fixes it, or if no update has been pushed yet, just wait (though do let me know, I may not always be aware; please avoid duplicate issues though). 
 
 ### Menu
 
