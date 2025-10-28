@@ -11,6 +11,9 @@ Amalgam is a general purpose open-source cheat for Team Fortress 2.
 - **How do I load Amalgam?** 
 <br>Amalgam is an internal DLL meant to be injected into TF2. More info [here](https://github.com/rei-2/Amalgam/wiki/Usage). 
 
+- **Amalgam fails to load, what should I do?** 
+<br>Redownload the latest DLL if it has been updated, else wait for a fix. More info [here](https://github.com/rei-2/Amalgam/wiki/Usage#Download). 
+
 - **How do I bind features in Amalgam?** 
 <br> Amalgam has no hardcoded binds, other than the menu binds. Instead it uses a system that allows you to separately bind nearly every option in the menu. More info [here](https://github.com/rei-2/Amalgam/wiki/Binds). 
 
