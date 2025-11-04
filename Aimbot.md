@@ -109,6 +109,8 @@ Which direct points to target.
 
 #### Modifiers
 Changes to projectile aimbot behavior. 
+<br>\- Charge shot: charges the shot for weapons like the stickybomb launcher, loose cannon, and huntsman. 
+<br>\- Cancel charge: automatically cancels the charge if a shot can't be made and/or the aimtype is disabled. 
 <br>\- Use prime time: account for delay in ability to detonate stickies. 
 
 #### Max simulation time
