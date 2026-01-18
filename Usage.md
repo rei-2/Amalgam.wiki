@@ -2,7 +2,7 @@
 
 Any DLL injector able to inject Amalgam into TF2 will work. [Xenos](https://github.com/DarthTon/Xenos/releases) or [Simple-Manual-Map-Injector](https://github.com/TheCruZ/Simple-Manual-Map-Injector)* are recommended. 
 
-\* May not support all exceptions 
+\* May not support all runtime exceptions 
 
 ### VAC
 
