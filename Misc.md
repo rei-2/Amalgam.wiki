@@ -112,7 +112,7 @@ Value to reduce scoreboard ping by. (500ms / [this](https://github.com/rei-2/Ama
 
 #### Anti-cheat compatibility
 Attempts to restrict cheat features to prevent detections via server sided anti-cheats. [This](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat-compatibility) will affect and prevent things like crithack and out of bounds viewangles. 
-<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat-compatibility) was mainly tested against [StAC](https://github.com/sapphonie/StAC-tf2) and may not work against every anit-cheat. 
+<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat-compatibility) was mainly tested against [StAC](https://github.com/sapphonie/StAC-tf2) and may not work against every anti-cheat. 
 List of things that [this](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat-compatibility) restricts/controls: 
 \- Crithack's command number forcing, though a pseudo crithack by avoiding crits is still possible. 
 <br>\- Prevents sending out-of-bounds player angles. 
