@@ -1,4 +1,6 @@
-Binds are what allows features to be bound to keys or other behaviors. Amalgam has no hardcoded binds, other than the menu binds. 
+Binds are what allows features to be bound to specific behaviors/situations. Amalgam has no hardcoded binds, other than the menu binds. 
+
+Binds can be used to control features based on *Key* inputs, player *Class*, *Weapon type*, or current *Item slot*. 
 
 Right clicking features in the menu allows quick binding but omits some features like naming and parenting. 
 
