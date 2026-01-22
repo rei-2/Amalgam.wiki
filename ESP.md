@@ -77,16 +77,20 @@ Size of blur glow. Disabled if 0.
 
 ## Misc
 
+#### Offscreen arrows
+Draws arrows to [target](https://github.com/rei-2/Amalgam/wiki/ESP#Targets) if offscreen. 
+
+#### Pickup timer
+Draws time until [targetted](https://github.com/rei-2/Amalgam/wiki/ESP#Targets) pickup respawns again. 
+
 #### Backtrack
 Whether or not to draw player backtrack models. 
 <br>\- Last/First: which models to draw. All of neither are selected. 
 <br>\- Always: draws regardless of weapon type if enabled. 
 
-#### Offscreen arrows
-Draws arrows to [target](https://github.com/rei-2/Amalgam/wiki/ESP#Targets) if offscreen. 
+#### Trajectory
+Draws radius and/or trajectory for [targetted](https://github.com/rei-2/Amalgam/wiki/ESP#Targets) projectiles. 
+<br>\- Predict: sets enabled visuals to use the predicted landing position rather than the current position of the projectile. 
 
 #### Sightlines
 Draws sightline for player if scoped or charging a shot. 
-
-#### Pickup timer
-Draws time until [targetted](https://github.com/rei-2/Amalgam/wiki/ESP#Targets) pickup respawns again. 
