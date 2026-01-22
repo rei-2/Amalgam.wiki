@@ -19,6 +19,7 @@ Automatically manipulate viewangles, fire shots, and more.
 #### Target selection
 \- FOV: use closest to crosshair. 
 <br>\- Distance: use closest to character. 
+<br>\- Hybrid: use closest to character, resize to max targets, then use closest to crosshair. 
 <br>Note: [melee](https://github.com/rei-2/Amalgam/wiki/Aimbot#Melee) always uses distance. 
 
 #### Target
