@@ -156,7 +156,7 @@ Fakes sent latency and shifts lag compensation window back, hitting targets furt
 Fakes sent interp and shifts lag compensation window back, hitting targets further in the past. Only takes effect on spawn. 
 
 #### Window
-Backtrack window to include. Higher values, such as past 185 ms, may miss more. 
+Backtrack window to include. Values higher than 185 not recommended since the window is not always able to be accurately predicted by the client. 
 
 ## Healing
 
