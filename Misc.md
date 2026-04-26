@@ -110,6 +110,13 @@ Value to reduce scoreboard ping by. (500ms / [this](https://github.com/rei-2/Ama
 
 ## Game
 
+#### Network fix
+Reduces the delay in network latency. 
+
+#### Bones optimization
+Uses bones more efficiently, though prevents interpolation from properly being used. 
+<br>Note: if [ESP](https://github.com/rei-2/Amalgam/wiki/ESP#ESP) is dragging behind the playermodel, you can enable the [interpolation](https://github.com/rei-2/Amalgam/wiki/Misc-visuals#Interpolation) removal to fix it. 
+
 #### Anti-cheat compatibility
 Attempts to restrict cheat features to prevent detections via server sided anti-cheats. [This](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat-compatibility) will affect and prevent things like crithack and out of bounds viewangles. 
 <br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat-compatibility) was mainly tested against [StAC](https://github.com/sapphonie/StAC-tf2) and may not work against every anti-cheat. 
@@ -122,18 +129,6 @@ List of things that [this](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-cheat
 <br>\- Restricts interp to 100ms. 
 <br>\- Spoofs convar querying. 
 <br>\- Assumes `sv_maxusrcmdprocessticks` is set to 8. 
-
-
-#### F2P chat bypass
-Allows opening the chat as a F2P. 
-<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#F2P-chat-bypass) is purely visual and will not actually allow you to talk. 
-
-#### Network fix
-Reduces the delay in network latency. 
-
-#### Bones optimization
-Uses bones more efficiently, though prevents interpolation from properly being used. 
-<br>Note: if [ESP](https://github.com/rei-2/Amalgam/wiki/ESP#ESP) is dragging behind the playermodel, you can enable the [interpolation](https://github.com/rei-2/Amalgam/wiki/Misc-visuals#Interpolation) removal to fix it. 
 
 
 
