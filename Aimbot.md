@@ -47,16 +47,10 @@ Don't target players that haven't been simulated within this number of ticks. Th
 Have the aimbot automatically shoot when a valid target is found. 
 
 #### FOV circle
-Whether or not to draw an FOV circle. Color controlled by the color picker to the side. 
+Whether or not to draw an [FOV](https://github.com/rei-2/Amalgam/wiki/Aimbot#Aim-FOV) circle. Color controlled by the color picker to the side. 
 
-#### Force crits
-Force a random crit. Crits cannot be forced for every shot. More info [here](https://www.youtube.com/watch?v=vr5wP5ysBXw). 
-
-#### Avoid random crits
-Avoid firing random crits. 
-
-#### Always melee crit
-When used with aimbot, [this](https://github.com/rei-2/Amalgam/wiki/Aimbot#Always-melee-crit) will always force a crit on melees. 
+#### Lead and restrict
+Target entities outside of the [FOV](https://github.com/rei-2/Amalgam/wiki/Aimbot#Aim-FOV) but keep final shot within the [FOV](https://github.com/rei-2/Amalgam/wiki/Aimbot#Aim-FOV). 
 
 #### No spread
 Attempt to nullify any spread applied. 
@@ -148,6 +142,8 @@ Attempts to simulate local and target to account for the swing delay and to swin
 #### Whip team
 With the Disciplinary Action equipped, target teammates to hit and give a speedboost. 
 
+
+
 ## Backtrack
 
 Manipulate lag compensation to hit targets more favorably. Set all 3 vars to 0 to effectively disable backtrack. 
@@ -161,10 +157,31 @@ Fakes sent interp and shifts lag compensation window back, hitting targets furth
 #### Window
 Backtrack window to include. Values higher than 185 not recommended since the window is not always able to be accurately predicted by the client. 
 
+
+
+## Crit Hack
+
+#### Force crits
+Force a random crit. Crits cannot be forced for every shot. More info [here](https://www.youtube.com/watch?v=vr5wP5ysBXw). 
+
+#### Avoid random crits
+Avoid firing random crits. 
+
+#### Always melee crit
+When used with aimbot, [this](https://github.com/rei-2/Amalgam/wiki/Aimbot#Always-melee-crit) will always force a crit on melees. 
+
+#### Crit effects
+When attempting to force a valid crit, the weapon will have crit effects visible. 
+
+
+
 ## Healing
 
 #### Heal priority
 How to include heal targets for the following features. 
+
+#### Danger ignore
+What targets to ignore when handling danger calculations. 
 
 #### Auto heal
 Automatically heal targets with the Medi Gun. Built into [general aimbot](https://github.com/rei-2/Amalgam/wiki/Aimbot#General) but ignores [target](https://github.com/rei-2/Amalgam/wiki/Aimbot#Target) and [ignore](https://github.com/rei-2/Amalgam/wiki/Aimbot#Ignore). 
