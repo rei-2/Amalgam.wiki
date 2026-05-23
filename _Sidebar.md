@@ -11,11 +11,22 @@ Aimbot
   - [Projectile](https://github.com/rei-2/Amalgam/wiki/Aimbot#Projectile)
   - [Melee](https://github.com/rei-2/Amalgam/wiki/Aimbot#Melee)
   - [Backtrack](https://github.com/rei-2/Amalgam/wiki/Aimbot#Backtrack)
+  - [Crit Hack](https://github.com/rei-2/Amalgam/wiki/Aimbot#Crit-Hack)
   - [Healing](https://github.com/rei-2/Amalgam/wiki/Aimbot#Healing)
 - [Draw](https://github.com/rei-2/Amalgam/wiki/Draw-aim)
   - [Line](https://github.com/rei-2/Amalgam/wiki/Draw-aim#Line)
   - [Hitbox](https://github.com/rei-2/Amalgam/wiki/Draw-aim#Hitbox)
+  - [Prediction](https://github.com/rei-2/Amalgam/wiki/Draw-aim#Prediction)
   - [Simulation](https://github.com/rei-2/Amalgam/wiki/Draw-aim#Simulation)
+
+HvH
+- [HvH](https://github.com/rei-2/Amalgam/wiki/HvH)
+  - [Antiaim](https://github.com/rei-2/Amalgam/wiki/HvH#Antiaim)
+  - [Resolver](https://github.com/rei-2/Amalgam/wiki/HvH#Resolver)
+  - [Doubletap](https://github.com/rei-2/Amalgam/wiki/HvH#Doubletap)
+  - [Fakelag](https://github.com/rei-2/Amalgam/wiki/HvH#Fakelag)
+  - [Auto Peek](https://github.com/rei-2/Amalgam/wiki/HvH#Auto-Peek)
+  - [Speedhack](https://github.com/rei-2/Amalgam/wiki/HvH#Speedhack)
 
 Visuals
 - [ESP](https://github.com/rei-2/Amalgam/wiki/ESP)
@@ -39,7 +50,7 @@ Visuals
   - [Indicators](https://github.com/rei-2/Amalgam/wiki/Menu#Indicators)
 
 Misc
-- [Main](https://github.com/rei-2/Amalgam/wiki/Misc)
+- [Misc](https://github.com/rei-2/Amalgam/wiki/Misc)
   - [Movement](https://github.com/rei-2/Amalgam/wiki/Misc#Movement)
   - [Automation](https://github.com/rei-2/Amalgam/wiki/Misc#Automation)
   - [Exploits](https://github.com/rei-2/Amalgam/wiki/Misc#Exploits)
@@ -47,14 +58,6 @@ Misc
   - [Queueing](https://github.com/rei-2/Amalgam/wiki/Misc#Queueing)
   - [Sound](https://github.com/rei-2/Amalgam/wiki/Misc#Sound)
   - [Mann vs. Machine](https://github.com/rei-2/Amalgam/wiki/Misc#Mann-vs-Machine)
-- [HvH](https://github.com/rei-2/Amalgam/wiki/HvH)
-  - [Doubletap](https://github.com/rei-2/Amalgam/wiki/HvH#Doubletap)
-  - [Fakelag](https://github.com/rei-2/Amalgam/wiki/HvH#Fakelag)
-  - [Antiaim](https://github.com/rei-2/Amalgam/wiki/HvH#Antiaim)
-  - [Resolver](https://github.com/rei-2/Amalgam/wiki/HvH#Resolver)
-  - [Auto Peek](https://github.com/rei-2/Amalgam/wiki/HvH#Auto-Peek)
-  - [Cheater Detection](https://github.com/rei-2/Amalgam/wiki/HvH#Cheater-Detection)
-  - [Speedhack](https://github.com/rei-2/Amalgam/wiki/HvH#Speedhack)
 
 Logs
 - [Playerlist](https://github.com/rei-2/Amalgam/wiki/Playerlist)
@@ -62,14 +65,8 @@ Logs
   - [Tags](https://github.com/rei-2/Amalgam/wiki/Playerlist#Tags)
 - [Settings](https://github.com/rei-2/Amalgam/wiki/Logging)
   - [Logging](https://github.com/rei-2/Amalgam/wiki/Logging#Logging)
-  - [Vote Start](https://github.com/rei-2/Amalgam/wiki/Logging#Vote-Start)
-  - [Vote Cast](https://github.com/rei-2/Amalgam/wiki/Logging#Vote-Cast)
-  - [Class change](https://github.com/rei-2/Amalgam/wiki/Logging#Class-change)
-  - [Damage](https://github.com/rei-2/Amalgam/wiki/Logging#Damage)
-  - [Cheat Detection](https://github.com/rei-2/Amalgam/wiki/Logging#Cheat-Detection)
-  - [Tags](https://github.com/rei-2/Amalgam/wiki/Logging#Tags)
-  - [Aliases](https://github.com/rei-2/Amalgam/wiki/Logging#Aliases)
-  - [Resolver](https://github.com/rei-2/Amalgam/wiki/Logging#Resolver)
+  - [Vote Start](https://github.com/rei-2/Amalgam/wiki/Logging#Vote-Start), [Vote Cast](https://github.com/rei-2/Amalgam/wiki/Logging#Vote-Cast), [Class change](https://github.com/rei-2/Amalgam/wiki/Logging#Class-change), [Damage](https://github.com/rei-2/Amalgam/wiki/Logging#Damage), [Cheat Detection](https://github.com/rei-2/Amalgam/wiki/Logging#Cheat-Detection), [Tags](https://github.com/rei-2/Amalgam/wiki/Logging#Tags), [Aliases](https://github.com/rei-2/Amalgam/wiki/Logging#Aliases), [Resolver](https://github.com/rei-2/Amalgam/wiki/Logging#Resolver)
+  - [Cheater Detection](https://github.com/rei-2/Amalgam/wiki/Logging#Cheater-Detection)
 - [Output](https://github.com/rei-2/Amalgam/wiki/Output)
 
 Settings
@@ -83,8 +80,8 @@ Settings
   - [Manager](https://github.com/rei-2/Amalgam/wiki/Materials#Manager)
   - [Editor](https://github.com/rei-2/Amalgam/wiki/Materials#Editor)
 - [Extra](https://github.com/rei-2/Amalgam/wiki/Extra)
+  - [Functions](https://github.com/rei-2/Amalgam/wiki/Extra#Functions)
   - [Debug](https://github.com/rei-2/Amalgam/wiki/Extra#Debug)
-  - [Buttons](https://github.com/rei-2/Amalgam/wiki/Extra#Buttons)
 
 Misc
 - [Commands](https://github.com/rei-2/Amalgam/wiki/Commands)
