@@ -117,10 +117,10 @@ Disables message of the day.
 
 ## Viewmodel
 
-#### Crosshair aim position
+#### Crosshair aim
 Draws crosshair at targetted [aimbot](https://github.com/rei-2/Amalgam/wiki/Aimbot) position. 
 
-#### Viewmodel aim position
+#### Viewmodel aim
 Redirects viewmodel to targetted [aimbot](https://github.com/rei-2/Amalgam/wiki/Aimbot) position. 
 
 #### Offset X/Y/Z
