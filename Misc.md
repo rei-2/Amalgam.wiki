@@ -5,10 +5,10 @@
 <br>\- Legit: automatically strafes player based on camera movement. 
 <br>\- Directional: automatically strafes player based on movement keys. 
 
-#### Auto strafe turn scale
+#### Turn scale
 How fast for the directional [auto strafe](https://github.com/rei-2/Amalgam/wiki/Misc#Auto-strafe) to turn. 
 
-#### Auto strafe max delta
+#### Max delta
 Maximum amount for the directional [auto strafe](https://github.com/rei-2/Amalgam/wiki/Misc#Auto-strafe) to try to turn. 
 
 #### Bunnyhop
@@ -21,14 +21,21 @@ Automatically jump when walking off of a ledge.
 Automatically prevent fall damage in some situations. [This](https://github.com/rei-2/Amalgam/wiki/Misc#Auto-jumpbug) is active while ducking. 
 <br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Auto-jumpbug) is unreliable without setups, do not depend on it. 
 
-#### No push
-Disables pushback from teammates. 
+#### Break jump
+Breaks jump animations for other players. 
 
 #### Auto rocket jump
 Automatically aim and perform a rocket jump. 
 
 #### Auto ctap
 Automatically perform a rocket jump without aiming. 
+
+#### Auto FaN jump
+Automatically perform a higher jump with the Force-a-nature. 
+<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Auto-FaN-jump) uses viewangle manipulation, [this](https://github.com/rei-2/Amalgam/wiki/Misc#Auto-FaN-jump) will be visible to other players. 
+
+#### Auto rev jump
+Automatically jump when starting to rev miniguns. 
 
 #### Fast stop
 Automatically stop quicker. 
@@ -41,14 +48,14 @@ Start walking quicker.
 Move faster while ducking, though may not work all the time and may need the user to duck while walking. 
 <br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Duck-speed) uses viewangle manipulation, if ticks can't be choked [this](https://github.com/rei-2/Amalgam/wiki/Misc#Duck-speed) will be visible to other players. 
 
-#### Movement lock
-Locks movement in a direction regardless of viewangles. 
-
-#### Break jump
-Breaks jump animations for other players. 
-
 #### Shield turn rate
 Allows for faster turning rates with the Splendid Screen and Chargin' Targe. 
+
+#### No push
+Disables pushback from teammates. 
+
+#### Movement lock
+Locks movement in a direction regardless of viewangles. 
 
 
 
@@ -56,6 +63,13 @@ Allows for faster turning rates with the Splendid Screen and Chargin' Targe.
 
 #### Anti-backstab
 Attempts to prevent being backstabbed by changing viewangles. 
+
+#### Taunt control
+Allows for better control of taunts. Sets taunt yaw to viewangles and allows for more control with movement keys. 
+
+#### Kart control
+Allows for better control of karts. Sets kart yaw to viewangles and allows for more control with movement keys. Disables kart cage movement restriction. 
+<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Kart-control) uses viewangle manipulation, if ticks can't be choked [this](https://github.com/rei-2/Amalgam/wiki/Misc#Kart-control) will be visible to other players. 
 
 #### Anti-AFK
 Prevents getting kicked for being AFK by periodically sending movement key presses*. 
@@ -65,13 +79,6 @@ Prevents getting kicked for being AFK by periodically sending movement key press
 Prevents auto-balance from putting you on the other team by retrying. 
 <br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Anti-autobalance) will not work on the instant autobalance while dead. 
 <br>Note: you may get an ad-hoc connection error if retrying too many times on Valve servers. 
-
-#### Taunt control
-Allows for better control of taunts. Sets taunt yaw to viewangles and allows for more control with movement keys. 
-
-#### Kart control
-Allows for better control of karts. Sets kart yaw to viewangles and allows for more control with movement keys. Disables kart cage movement restriction. 
-<br>Note: [this](https://github.com/rei-2/Amalgam/wiki/Misc#Kart-control) uses viewangle manipulation, if ticks can't be choked [this](https://github.com/rei-2/Amalgam/wiki/Misc#Kart-control) will be visible to other players. 
 
 #### Auto F2 ignored
 Automatically votes F2 on any friends/party members or anyone ignored. 
