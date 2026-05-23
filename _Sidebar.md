@@ -65,8 +65,8 @@ Logs
   - [Tags](https://github.com/rei-2/Amalgam/wiki/Playerlist#Tags)
 - [Settings](https://github.com/rei-2/Amalgam/wiki/Logging)
   - [Logging](https://github.com/rei-2/Amalgam/wiki/Logging#Logging)
-  - [Vote Start](https://github.com/rei-2/Amalgam/wiki/Logging#Vote-Start), [Vote Cast](https://github.com/rei-2/Amalgam/wiki/Logging#Vote-Cast), [Class change](https://github.com/rei-2/Amalgam/wiki/Logging#Class-change), [Damage](https://github.com/rei-2/Amalgam/wiki/Logging#Damage), [Cheat Detection](https://github.com/rei-2/Amalgam/wiki/Logging#Cheat-Detection), [Tags](https://github.com/rei-2/Amalgam/wiki/Logging#Tags), [Aliases](https://github.com/rei-2/Amalgam/wiki/Logging#Aliases), [Resolver](https://github.com/rei-2/Amalgam/wiki/Logging#Resolver)
-  - [Cheater Detection](https://github.com/rei-2/Amalgam/wiki/Logging#Cheater-Detection)
+  - [Log options](https://github.com/rei-2/Amalgam/wiki/Logging#Log-options)
+  - [Cheat Detection](https://github.com/rei-2/Amalgam/wiki/Logging#Cheat-Detection)
 - [Output](https://github.com/rei-2/Amalgam/wiki/Output)
 
 Settings
