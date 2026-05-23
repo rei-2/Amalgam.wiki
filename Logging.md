@@ -2,8 +2,6 @@
 
 Controls outputting of information related to the game. 
 
-
-
 #### Logs
 Which types of events to output information for. 
 
@@ -13,22 +11,37 @@ Where to position toasts.
 #### Notification time
 Duration to keep notifications for
 
-#### Log to
-Where to output information to. 
-
-#### Vote Start
-#### Vote Cast
-#### Class Change
-#### Damage
-#### Cheat Detection
-#### Tags
-#### Aliases
-#### Resolver
-Individual options for [log to](https://github.com/rei-2/Amalgam/wiki/Logging#Log-to). 
 
 
+## Log options
 
-## Cheater Detection
+#### Vote start log to
+Where to output logs for vote starts. 
+
+#### Vote cast log to
+Where to output logs for vote casts. 
+
+#### Class change log to
+Where to output logs for class changes. 
+
+#### Damage log to
+Where to output logs for damage dealt by the player. 
+
+#### Cheat detection log to
+Where to output logs for cheat detections. 
+
+#### Tags log to
+Where to output logs for changes done to players' tags. 
+
+#### Aliases log to
+Where to output logs for changes done to players' aliases. 
+
+#### Resolver log to
+Where to output logs for changes to a player's resolver state. 
+
+
+
+## Cheat Detection
 
 Attempts to detect and mark players based on different heuristics. May not always be accurate. 
 
@@ -42,11 +55,11 @@ Which methods to use for detection.
 #### Detections required
 Amount of detections required to mark a player as a cheater. Keep as 0 to disable [this](https://github.com/rei-2/Amalgam/wiki/Logging#Detections-required) functionality. 
 
-#### Minimum choking
+#### Min choking
 Minimum amount of ticks players need to choke to be detected in packet choking detection. 
 
-#### Minimum flick angle
+#### Min flick angle
 Minimum angle in degrees from the first angle to second to be detected in aim flick detection. 
 
-#### Maximum flick noise
+#### Max flick noise
 Maximum angle in degrees from the first angle to third to be detected in aim flick detection. 
